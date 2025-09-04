@@ -21,7 +21,7 @@
 </div>
 
 <div id="keys" align="center">
-  <sub>Data analyst | Bankbipe dell qdo para de carregar | Acquirer
+  <sub>Data analyst | Bank | Acquirer
   </sub>
 </div>
 
